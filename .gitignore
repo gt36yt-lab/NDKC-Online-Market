@@ -1,0 +1,39 @@
+# Flutter / Dart
+**/.dart_tool/
+**/.gradle/
+**/build/
+**/android/local.properties
+**/ios/Flutter/
+**/ios/Pods/
+**/macos/Flutter/
+**/linux/flutter/
+**/windows/flutter/
+**/.idea/
+**/.vscode/
+*.iml
+*.log
+*.lock
+*.xcuserstate
+*.xcuserdata/
+DerivedData/
+flutter_export_environment.sh
+
+# Flutter plugin files
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+
+# iOS build artifacts
+**/Pods/
+**/Runner.xcworkspace/
+**/Generated.xcconfig
+**/Flutter.framework/
+**/App.framework/
+
+# macOS build artifacts
+**/Flutter/ephemeral/
+
+# Misc
+.DS_Store
+.metadata
+.packages
